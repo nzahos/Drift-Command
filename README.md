@@ -1,12 +1,20 @@
 # Drift Command
 
-![Veilborn guardians and their Hollow King on the battlefield](art/veilborn.png)
+![The Veilborn Night Oracle and its army on the battlefield](art/veilborn.png)
 
 A Windows real-time strategy playtest with 11 factions. Build a base, command an army, or jump into first person and fight alongside your troops.
 
 ## Play on Windows x64
 
-[See public playtest releases and patch notes](https://github.com/nzahos/Drift-Command/releases). The Windows launcher will appear here with the first published release.
+**[Download the launcher](https://github.com/nzahos/Drift-Command/releases/latest/download/Drift-Command-Launcher.exe)** · [Release notes and manual downloads](https://github.com/nzahos/Drift-Command/releases)
+
+1. Keep `Drift-Command-Launcher.exe` wherever you like. Run it and choose **Install & play**.
+2. Start **Single Player Skirmish**, try the **Unit browser**, or join a friend through **Co-op Skirmish**.
+3. Open the same launcher next time. It checks for new builds, shows the patch notes and updates the game. You can play an installed build offline.
+
+No Git, GitHub account, Unity editor or separate .NET installation is needed. The first install needs internet access. Keep about 1 GB free for installing and updating. A graphics device with Direct3D 11 support is required.
+
+The launcher checks the publisher signature on the update list and verifies the game archive and its files. The playtest executable is unsigned by a Windows code-signing publisher. Download it from this repository. If you prefer to install manually, use the Windows ZIP from a release and extract the full folder before starting `Drift Command.exe`.
 
 ## Play with friends
 
