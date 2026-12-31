@@ -1,6 +1,6 @@
 # Drift Command
 
-![The Veilborn Night Oracle and its army on the battlefield](art/veilborn.png)
+[![Scrap Armada gameplay preview](https://github.com/nzahos/Drift-Command/releases/download/v0.8.0-playtest12.10/Patch-Preview.png)](https://github.com/nzahos/Drift-Command/releases/tag/v0.8.0-playtest12.10)
 
 A Windows real-time strategy playtest with 11 factions. Build a base, command an army, or jump into first person and fight alongside your troops.
 
@@ -12,7 +12,7 @@ A Windows real-time strategy playtest with 11 factions. Build a base, command an
 2. Start **Single Player Skirmish**, try the **Unit browser**, or join a friend through **Co-op Skirmish**.
 3. Keep opening the same file. It updates the launcher first, restarts if needed, then checks for game updates and shows the patch notes. Game updates are automatic by default. You can play an installed build offline.
 
-Already using **launcher 1.0**? Download the launcher above once and use that copy from now on. Your existing launcher installation and settings carry over. Version 1.1.0 and later show the launcher version beside Settings.
+Already using **launcher 1.0**? Download the launcher above once and use that copy from now on. Your existing launcher installation and settings carry over. **Launcher 1.2.0** shows a gameplay preview behind the patch notes. Expand the picture for a closer look. Press **Esc** to return.
 
 No Git, GitHub account, Unity editor or separate .NET installation is needed. The first install needs internet access. Keep about 1 GB free for installing and updating. A graphics device with Direct3D 11 support is required.
 
@@ -24,30 +24,15 @@ The launcher verifies the publisher signature on both update lists, checks the n
 
 This is a development playtest using Steam's Spacewar App ID 480. Spacewar may appear as the game name. Testing tools are available to all players through **F8**, so play with people you trust. Solo and local network play do not need Steam.
 
-## Playtest 12.9 · Kingfall
+## [Playtest 12.10 · Scrap Armada](https://github.com/nzahos/Drift-Command/releases/tag/v0.8.0-playtest12.10)
 
-![The Ashen King holds Kingspike above the saddle as Gravewing faces a line of tanks.](art/kingfall-12-9.jpg)
+Take the rebuilt **Syndicate** into a skirmish. Close in with Boarder shotguns, pull targets together with Splicer harpoons and send in the Hullcutters with their saws. Look for the Prize Ship’s salvage jaws and lift engines in the **Unit browser**.
 
-Select a tier 3 **Black Keep** and press **G**, or hold **R** and choose **Kingfall**. Spend 2,600 ore and the charge shared with **King’s Road**. Clear interceptors first. Mark a landing site beyond an enemy column and drag in the direction of flight.
+1. **Collect scrap.** Place an Air Still near ore. It collects loose scrap within 18 m and earns extra ore from nearby allied deliveries. Send Salvagers within 8 m of wrecks before a rival gets there.
+2. **Open the Black market.** Select a unit or building and click **Scrap** or press **Ctrl + J**. Press **1** for Boilerplate armor, **2** for Redline speed and faster fire, or **3** for a boarding pod near your selection. **Esc** closes the market. The battle keeps running.
+3. **Upgrade the Freeport.** At tier 2, **Q** drops a Pit Stop with repair drones. At tier 3, **E** launches Skyjack to steal ore and **V** calls Keelhaul. Aim the twin anchors along an enemy column and watch for timed charges.
 
-1. **Watch the spear.** Kingspike hits at 2.1 seconds and plows a furrow until 5.9 seconds. The path stretches 80, 120 or 160 m by strike grade.
-2. **Wait for the roar.** Gravewing lands beside the spear at 7.4 seconds. The Ashen King pulls it free from the saddle and Gravewing roars. At 12.4 seconds, give orders or press **F** to ride. Hold left for fire and press **Q** for Tail Sweep. Only the summoner hears *The Last Standard*.
-3. **Fight on foot.** When Gravewing falls, the King gets a fresh health bar. During his protected 21.7-second vigil, he drives Kingspike blade-first into the ground, walks to the dragon and kneels before retrieving it. Each heavy step dents the ground. Chain three swings for a slam. The King’s split crimson cloak catches the wind and trails his turns. He carries Kingspike with the crescent facing forward.
-4. **Aim for a safe recovery.** On foot, **Q** starts a 3-second javelin windup. Kingspike flies for 1.6 seconds and slides for 2.3 seconds. The King walks to retrieve it before taking new orders.
-
-**Watch the King’s corruption meter.** Hostile shadow can turn him while mounted or on foot. He still resists crowd control. Exposure carries over in seconds when the dragon dies. The King finishes his protected farewell before he can turn. If you hear whispers and a double pulse, retreat to clear ground. Exposure drains twice as fast there.
-
-| Kingfall tier | Mounted | On foot |
-| --- | ---: | ---: |
-| I | 5:22 | 5:06 |
-| II | 5:56 | 5:32 |
-| III | 6:00 | 5:58 |
-
-These are full exposure times at normal maximum health. Wounds do not shorten them. Dismounting changes the threshold, so the meter can jump.
-
-All 11 armies can build **Behemoth Gates** with **T then P**. Heavy gates and walls keep their height through upgrades and can defend both faces. Black Banner Longbows and Arbalists get five times their usual range on parapets.
-
-The Veilborn **Sun Eater** starts at 270 ore and 1,170 HP. Each upgrade expands both shadow and eclipse radii by 33%. Veilborn units and range dummies are immune to corruption.
+Listen for 27 new sound effects and two original Syndicate tracks, *Boneyard Shuffle* and *Keelhaul*. Update every PC to **12.10** before joining a lobby.
 
 ## First orders
 
@@ -72,7 +57,13 @@ Choose **Unit browser** from the title screen. Press **Ctrl + F** or **/** to se
 | End | Restart the test |
 | Page Up / Page Down | Cycle through the roster |
 
-Open **Shadow test** with a mobile unit to watch its last 15 seconds before conversion. Move into daylight to shed exposure, or watch the new guardian's patrol. Pan to stop following it.
+Open **Shadow test** with a mobile unit to watch its last 15 seconds before conversion. Move into daylight to shed exposure, or watch the new guardian's patrol. A ring of black thorns spins over a fully converted soldier or vehicle. Pan to stop following it.
+
+In **F8** sandbox settings, turn on **Hollow skin** for the selected unit to preview the look without changing its team or abilities. Turn it off in the same menu. You can preview the Dragon King on foot after he finishes mourning. He leaves no body for a Reclaimer in a match.
+
+As **The Hollow**, train a **Reclaimer** at the Charnel. Press **E** and choose a fallen unit. The reclaimed body grows a new skin, pulsing yellow sacs and tendrils along its moving parts. Press **F** to see the change from inside the unit.
+
+Zoom in on the **Blightbearer** to see the pits in its skin and fine growth lines on the horn. At the **Graft Works**, pale ribs stand out against bands of muscle. Open a **Maw Gate** to watch the jaws part. Growths on infected gates stay by the posts, and growths on vehicles leave antenna tips and muzzles clear.
 
 ## Feedback and support
 
