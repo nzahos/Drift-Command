@@ -8,13 +8,15 @@ A Windows real-time strategy playtest with 11 factions. Build a base, command an
 
 **[Download the launcher](https://github.com/nzahos/Drift-Command/releases/latest/download/Drift-Command-Launcher.exe)** · [Release notes and manual downloads](https://github.com/nzahos/Drift-Command/releases)
 
-1. Keep `Drift-Command-Launcher.exe` wherever you like. Run it and choose **Install & play**.
+1. Save `Drift-Command-Launcher.exe` somewhere convenient and open it. The game installs automatically. Select **Play** when it’s ready.
 2. Start **Single Player Skirmish**, try the **Unit browser**, or join a friend through **Co-op Skirmish**.
-3. Open the same launcher next time. It checks for new builds, shows the patch notes and updates the game. You can play an installed build offline.
+3. Keep opening the same file. It updates the launcher first, restarts if needed, then checks for game updates and shows the patch notes. Game updates are automatic by default. You can play an installed build offline.
+
+Already using **launcher 1.0**? Download the launcher above once and use that copy from now on. Your existing launcher installation and settings carry over. Version 1.1.0 and later show the launcher version beside Settings.
 
 No Git, GitHub account, Unity editor or separate .NET installation is needed. The first install needs internet access. Keep about 1 GB free for installing and updating. A graphics device with Direct3D 11 support is required.
 
-The launcher checks the publisher signature on the update list and verifies the game archive and its files. The playtest executable is unsigned by a Windows code-signing publisher. Download it from this repository. If you prefer to install manually, use the Windows ZIP from a release and extract the full folder before starting `Drift Command.exe`.
+The launcher verifies the publisher signature on both update lists, checks the new launcher file and verifies the game archive and its contents. The Windows executables do not have an Authenticode certificate. Download the launcher from this repository. If you prefer a manual install, extract the full Windows ZIP before starting `Drift Command.exe`.
 
 ## Play with friends
 
