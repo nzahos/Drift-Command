@@ -24,6 +24,31 @@ The launcher verifies the publisher signature on both update lists, checks the n
 
 This is a development playtest using Steam's Spacewar App ID 480. Spacewar may appear as the game name. Testing tools are available to all players through **F8**, so play with people you trust. Solo and local network play do not need Steam.
 
+## Playtest 12.9 · Kingfall
+
+![The Ashen King holds Kingspike above the saddle as Gravewing faces a line of tanks.](art/kingfall-12-9.jpg)
+
+Select a tier 3 **Black Keep** and press **G**, or hold **R** and choose **Kingfall**. Spend 2,600 ore and the charge shared with **King’s Road**. Clear interceptors first. Mark a landing site beyond an enemy column and drag in the direction of flight.
+
+1. **Watch the spear.** Kingspike hits at 2.1 seconds and plows a furrow until 5.9 seconds. The path stretches 80, 120 or 160 m by strike grade.
+2. **Wait for the roar.** Gravewing lands beside the spear at 7.4 seconds. The Ashen King pulls it free from the saddle and Gravewing roars. At 12.4 seconds, give orders or press **F** to ride. Hold left for fire and press **Q** for Tail Sweep. Only the summoner hears *The Last Standard*.
+3. **Fight on foot.** When Gravewing falls, the King gets a fresh health bar. During his protected 21.7-second vigil, he drives Kingspike blade-first into the ground, walks to the dragon and kneels before retrieving it. Each heavy step dents the ground. Chain three swings for a slam. The King’s split crimson cloak catches the wind and trails his turns. He carries Kingspike with the crescent facing forward.
+4. **Aim for a safe recovery.** On foot, **Q** starts a 3-second javelin windup. Kingspike flies for 1.6 seconds and slides for 2.3 seconds. The King walks to retrieve it before taking new orders.
+
+**Watch the King’s corruption meter.** Hostile shadow can turn him while mounted or on foot. He still resists crowd control. Exposure carries over in seconds when the dragon dies. The King finishes his protected farewell before he can turn. If you hear whispers and a double pulse, retreat to clear ground. Exposure drains twice as fast there.
+
+| Kingfall tier | Mounted | On foot |
+| --- | ---: | ---: |
+| I | 5:22 | 5:06 |
+| II | 5:56 | 5:32 |
+| III | 6:00 | 5:58 |
+
+These are full exposure times at normal maximum health. Wounds do not shorten them. Dismounting changes the threshold, so the meter can jump.
+
+All 11 armies can build **Behemoth Gates** with **T then P**. Heavy gates and walls keep their height through upgrades and can defend both faces. Black Banner Longbows and Arbalists get five times their usual range on parapets.
+
+The Veilborn **Sun Eater** starts at 270 ore and 1,170 HP. Each upgrade expands both shadow and eclipse radii by 33%. Veilborn units and range dummies are immune to corruption.
+
 ## First orders
 
 - Press **F4** to find a builder. Use **B** for infantry production and **R** for supply. Once both are ready, press **U** at your base to unlock armor. Finish an armor factory and research station before upgrading to tier 3.
@@ -35,7 +60,7 @@ This is a development playtest using Steam's Spacewar App ID 480. Spacewar may a
 
 ![Unit browser with a live practice fight](art/sandbox.png)
 
-Choose **Unit browser** from the title screen. Press **Ctrl + F** or **/** to search across factions. Select any of 311 units and structures, or Shift-click to add one to the existing fight. Armed dummies return fire. Try a tier 3 command base for super abilities.
+Choose **Unit browser** from the title screen. Press **Ctrl + F** or **/** to search across factions. Select any of 323 units and structures, or Shift-click to add one to the existing fight. Armed dummies return fire. Try a tier 3 command base for super abilities.
 
 | Control | Action |
 | --- | --- |
