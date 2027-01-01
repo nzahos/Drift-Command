@@ -1,6 +1,6 @@
 # Drift Command
 
-[![The Second Toll gameplay preview](https://github.com/nzahos/Drift-Command/releases/download/v0.8.0-playtest12.12/Patch-Preview.png)](https://github.com/nzahos/Drift-Command/releases/tag/v0.8.0-playtest12.12)
+[![Unbroken gameplay preview](https://github.com/nzahos/Drift-Command/releases/download/v0.8.0-playtest12.13/Patch-Preview.png)](https://github.com/nzahos/Drift-Command/releases/tag/v0.8.0-playtest12.13)
 
 A Windows real-time strategy playtest with 11 factions. Build a base, command an army, or jump into first person and fight alongside your troops.
 
@@ -23,6 +23,18 @@ The launcher verifies the publisher signature on both update lists, checks the n
 **Use the same build on every PC.** Sign in to the Steam desktop client. The host creates a fresh lobby and selects **Invite friends** or **Copy ID**. Guests can accept the invite or paste the complete lobby number. Pick matching teams for co-op or opposing teams for a versus game.
 
 This is a development playtest using Steam's Spacewar App ID 480. Spacewar may appear as the game name. Testing tools are available to all players through **F8**, so play with people you trust. Solo and local network play do not need Steam.
+
+## [Playtest 12.13 · Unbroken](https://github.com/nzahos/Drift-Command/releases/tag/v0.8.0-playtest12.13)
+
+**Keep the same seat.** Steam recovery can cover repeated interruptions in one match. Stay in the lobby while the AI holds your line. Each successful handover resets the retry count. A large match can take up to 45 seconds to transfer as long as updates keep arriving. Groups of Votaries and Aegis generators now send smaller updates during sustained fire and recharge.
+
+**Catch the last casualty.** Requiem reserves every unspent body in range, right through its final tick. Clear space after the bell falls silent and the waiting troops can still rise for the caster. Each body can return only once.
+
+**Watch the edge.** The Veilborn need friendly shadow across the entire foundation, including the corners of rotated walls and gates. A new Eclipse Well can still start in the light. Every building, including the Well, needs full coverage to shift.
+
+**Grow stronger.** Each point of Mirekin maturity adds 1% to the burn from acid shots as well as the impact. A projectile keeps the bonus it had at launch.
+
+**Zoom out.** Skyhook chains, wrecks, giants and more combat effects now follow **RTS detail range**. The default is **130%**. Choose **Full** to keep close-up detail at any tactical zoom. Large battles can run slower at this setting.
 
 ## [Playtest 12.12 · The Second Toll](https://github.com/nzahos/Drift-Command/releases/tag/v0.8.0-playtest12.12)
 
@@ -70,7 +82,7 @@ Select a Mirekin Tender to grow two new defenses on Blight. **O** places the Aby
 - **Find blue ore.** Guarded blue veins hold twice as much ore. A worker brings home 15% more per full trip. The Syndicate’s Skyjack shows each vein it drains.
 - **Tune a skirmish.** Try **Very Easy** or **Easy** between Training and Standard. In **Settings → Performance**, adjust **RTS detail range** to keep detailed models and animations visible farther out. The new default is 130%.
 
-Use **12.12** on every PC before starting a Steam lobby.
+Use **12.13** on every PC before starting a Steam lobby.
 
 ## First orders
 
