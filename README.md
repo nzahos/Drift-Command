@@ -12,7 +12,9 @@ A Windows real-time strategy playtest with 11 factions. Build a base, command an
 2. Start **Single Player Skirmish**, try the **Unit browser**, or join a friend through **Co-op Skirmish**.
 3. Keep opening the same file. It updates the launcher first, restarts if needed, then checks for game updates and shows the patch notes. Game updates are automatic by default. You can play an installed build offline.
 
-Already using **launcher 1.0**? Download the launcher above once and use that copy from now on. Your existing launcher installation and settings carry over. **Launcher 1.2.0** shows a gameplay preview behind the patch notes. Expand the picture for a closer look. Press **Esc** to return.
+**Launcher 1.2.1** closes when the game starts. Opening the new launcher again brings its existing window back into view. If launcher 1.0 or a stuck older copy cannot update, download the latest launcher above and open it once. Your game and settings carry over.
+
+Use the **left and right arrows** on Play to browse patch artwork, highlights and notes. **Latest** jumps back to the newest patch. Browsing leaves the installed version alone. **NEW** marks patches since the last version you played on this PC. Starting a game clears the badge for that patch and every earlier one.
 
 No Git, GitHub account, Unity editor or separate .NET installation is needed. The first install needs internet access. Keep about 1 GB free for installing and updating. A graphics device with Direct3D 11 support is required.
 
