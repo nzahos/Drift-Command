@@ -1,6 +1,6 @@
 # Drift Command
 
-[![Scrap Armada gameplay preview](https://github.com/nzahos/Drift-Command/releases/download/v0.8.0-playtest12.10/Patch-Preview.png)](https://github.com/nzahos/Drift-Command/releases/tag/v0.8.0-playtest12.10)
+[![Living Siege gameplay preview](https://github.com/nzahos/Drift-Command/releases/download/v0.8.0-playtest12.11/Patch-Preview.png)](https://github.com/nzahos/Drift-Command/releases/tag/v0.8.0-playtest12.11)
 
 A Windows real-time strategy playtest with 11 factions. Build a base, command an army, or jump into first person and fight alongside your troops.
 
@@ -24,28 +24,52 @@ The launcher verifies the publisher signature on both update lists, checks the n
 
 This is a development playtest using Steam's Spacewar App ID 480. Spacewar may appear as the game name. Testing tools are available to all players through **F8**, so play with people you trust. Solo and local network play do not need Steam.
 
-## [Playtest 12.10 · Scrap Armada](https://github.com/nzahos/Drift-Command/releases/tag/v0.8.0-playtest12.10)
+## [Playtest 12.11 · Living Siege](https://github.com/nzahos/Drift-Command/releases/tag/v0.8.0-playtest12.11)
 
-Take the rebuilt **Syndicate** into a skirmish. Close in with Boarder shotguns, pull targets together with Splicer harpoons and send in the Hullcutters with their saws. Look for the Prize Ship’s salvage jaws and lift engines in the **Unit browser**.
+Every army has a new **64-project research tree**. Build a research station, select it and press **K**. Follow one of six branches to a signature project and a keystone. The field guide lets you explore every army's tree outside a match.
 
-1. **Collect scrap.** Place an Air Still near ore. It collects loose scrap within 18 m and earns extra ore from nearby allied deliveries. Send Salvagers within 8 m of wrecks before a rival gets there.
-2. **Open the Black market.** Select a unit or building and click **Scrap** or press **Ctrl + J**. Press **1** for Boilerplate armor, **2** for Redline speed and faster fire, or **3** for a boarding pod near your selection. **Esc** closes the market. The battle keeps running.
-3. **Upgrade the Freeport.** At tier 2, **Q** drops a Pit Stop with repair drones. At tier 3, **E** launches Skyjack to steal ore and **V** calls Keelhaul. Aim the twin anchors along an enemy column and watch for timed charges.
+- **Pick a goal.** Select a distant perk to see its route. **Ctrl + click** or **Queue route** pays for all missing prerequisites and the perk. **Shift + click** adds individual projects. Use **U** to upgrade a station for higher tiers.
+- **Pay per step.** At a tier 1 station, select even a tier 3 goal and press **P**. The station completes the lower tiers first, spending ore only as each step starts. It waits for more ore or a manual **U** upgrade when necessary.
+- **Manage the clock.** Press **Q** for a schedule with finish times, move waiting projects and check refunds before cancelling. **Tab** switches stations. Each can work on a different branch at the same time. The battle continues while the tree is open.
+- **Practice in Unit browser.** Choose a research station under **Structures** and press **K**. Click **Lab clock** to try a route at **1×**, **8×** or **64×** with match prices. Combat keeps its usual speed. **Space** pauses the sandbox.
+- **Try Twin aftershocks.** At a tier 3 Veilborn Dark Archive, take the Starless pact branch. The eight-project route costs 4,535 ore and takes 8 minutes 40 seconds from scratch. A tier 4 Sun Eater's bomb then splits into two more blasts.
 
-Listen for 27 new sound effects and two original Syndicate tracks, *Boneyard Shuffle* and *Keelhaul*. Update every PC to **12.10** before joining a lobby.
+The Veilborn's buildings spread **50% farther**. Only the main base can start outside friendly shadow. Select a completed building and press **N** to move it to friendly shadow. Each building has its own five-minute recharge. Sun Eaters grant sight throughout their night. Tier 4 covers 216 m and can launch a shadow bomb every 30 seconds.
+
+Aegis and Sisters domes group new contributors for up to two seconds. A broken dome takes 30 seconds to return at 33% charge. A Votary costs 435 ore and a generator costs 790 ore. This build also fixes a Hollow King automatic attack that could disconnect the host.
+
+Select a Mirekin Tender to grow two new defenses on Blight. **O** places the Abyssal Maw. **T**, then **Z** places the Brood Mortar.
+
+| | Abyssal Maw | Brood Mortar |
+| --- | --- | --- |
+| Base cost and build time | 2,000 ore · 90 s | 1,600 ore · 75 s |
+| Tier 1 | 6 tendrils · 38 m | 6 Mawlings · 144 m |
+| Tier 2 | 8 tendrils · 44 m | 10 Mawlings · 191.52 m |
+| Tier 3 | 10 tendrils · 50 m | 14 Mawlings · 254.72 m |
+
+- **Feed the Maw.** It lifts small prey and throws them into its mouth. Each meal heals it for 10% of the victim’s maximum health. It slams the ground under heavy targets. At tier 3 it can swallow certain unshielded medium units at 30% health or less. In the sandbox, try **Mixed wave** to see both attacks.
+- **Protect the clutch.** The mortar fires once a minute and needs 22.5 m of clearance. Press **A** to aim a pod. It rolls past the impact point, tears into the soil and takes root. The Incubator needs 30 seconds to grow full-strength Mawlings. Breaking it early releases weaker, smaller ones. Leave one supply free per Mawling. To take direct control of a fully grown one, search for **Mawling** in Unit browser. In the sandbox, try **Hatch in 4 s** or select the Incubator and press **Test kill**.
+- **Fight from a wall.** Black Banner arrows and bolts follow your first-person reticle. Lead moving targets. Patrolling troops now stop to fight enemies in sight, respond to shooters and resume their route when the fight ends. The Scorpion starts at 144 m of reach with a 22.5 m minimum and keeps its wide scatter near maximum range.
+- **Try Mimic.** Fortify one base, expand to a second mine or scatter patrols across the map. The opposing AI mirrors each choice with its own troops and budget. Allied Mimics split the work.
+- **Plan heavy defenses.** Behemoth walls and gates require a completed tier 3 base and have 60% less health at every tier.
+- **Call Requiem.** Leave free supply and strike over fresh graves. A blocked body no longer stops the Hollow or the Sisters from raising another nearby unit during that pulse.
+- **Find blue ore.** Guarded blue veins hold twice as much ore. A worker brings home 15% more per full trip. The Syndicate’s Skyjack shows each vein it drains.
+- **Tune a skirmish.** Try **Very Easy** or **Easy** between Training and Standard. In **Settings → Performance**, adjust **RTS detail range** to keep detailed models and animations visible farther out. The new default is 130%.
+
+Use **12.11** on every PC before starting a Steam lobby.
 
 ## First orders
 
 - Press **F4** to find a builder. Use **B** for infantry production and **R** for supply. Once both are ready, press **U** at your base to unlock armor. Finish an armor factory and research station before upgrading to tier 3.
 - **Ctrl + G** sends idle workers to ore within 24 m of a base. A vein takes up to three miners. Right-click a crystal with your main base selected to send new workers there.
-- Hold left click and drag to turn most buildings. Press **T then M** with a worker to draw Behemoth walls. Use **R** to flip a wall while placing it.
+- Hold left click and drag to turn most buildings. Once you have a tier 3 base, use **T then M** for Behemoth walls and **T then P** for the matching gate. Use **R** to flip a wall while placing it.
 - Right-click an ally to follow. Press **F** to take first-person control and **F7** to issue orders on the map. Hold **R** for base powers.
 
 ## Try the live sandbox
 
 ![Unit browser with a live practice fight](art/sandbox.png)
 
-Choose **Unit browser** from the title screen. Press **Ctrl + F** or **/** to search across factions. Select any of 323 units and structures, or Shift-click to add one to the existing fight. Armed dummies return fire. Try a tier 3 command base for super abilities.
+Choose **Unit browser** from the title screen. Press **Ctrl + F** or **/** to search across factions. Select any of 326 units and structures, or Shift-click to add one to the existing fight. Armed dummies return fire. Try a tier 3 command base for super abilities.
 
 | Control | Action |
 | --- | --- |
@@ -59,7 +83,7 @@ Choose **Unit browser** from the title screen. Press **Ctrl + F** or **/** to se
 
 Open **Shadow test** with a mobile unit to watch its last 15 seconds before conversion. Move into daylight to shed exposure, or watch the new guardian's patrol. A ring of black thorns spins over a fully converted soldier or vehicle. Pan to stop following it.
 
-In **F8** sandbox settings, turn on **Hollow skin** for the selected unit to preview the look without changing its team or abilities. Turn it off in the same menu. You can preview the Dragon King on foot after he finishes mourning. He leaves no body for a Reclaimer in a match.
+Click **Infection** on a mobile unit to preview its Hollow form with its team and stats unchanged. **Test kill** previews a real death, even with God mode on. Try **Kill dragon** to see the Black Banner king dismount. Wait for his vigil to end before testing his second phase.
 
 As **The Hollow**, train a **Reclaimer** at the Charnel. Press **E** and choose a fallen unit. The reclaimed body grows a new skin, pulsing yellow sacs and tendrils along its moving parts. Press **F** to see the change from inside the unit.
 
