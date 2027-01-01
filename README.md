@@ -1,6 +1,6 @@
 # Drift Command
 
-[![Unbroken gameplay preview](https://github.com/nzahos/Drift-Command/releases/download/v0.8.0-playtest12.13/Patch-Preview.png)](https://github.com/nzahos/Drift-Command/releases/tag/v0.8.0-playtest12.13)
+[![Glasswind gameplay preview](https://github.com/nzahos/Drift-Command/releases/download/v0.8.0-playtest12.14/Patch-Preview.png)](https://github.com/nzahos/Drift-Command/releases/tag/v0.8.0-playtest12.14)
 
 A Windows real-time strategy playtest with 11 factions. Build a base, command an army, or jump into first person and fight alongside your troops.
 
@@ -25,6 +25,16 @@ The launcher verifies the publisher signature on both update lists, checks the n
 **Use the same build on every PC.** Sign in to the Steam desktop client. The host creates a fresh lobby and selects **Invite friends** or **Copy ID**. Guests can accept the invite or paste the complete lobby number. Pick matching teams for co-op or opposing teams for a versus game.
 
 This is a development playtest using Steam's Spacewar App ID 480. Spacewar may appear as the game name. Testing tools are available to all players through **F8**, so play with people you trust. Solo and local network play do not need Steam.
+
+## [Playtest 12.14 · Glasswind](https://github.com/nzahos/Drift-Command/releases/tag/v0.8.0-playtest12.14)
+
+**Choose Glasswind Basin or Frontier in the battle lobby.** The new 1,024 × 1,024 m desert has two oasis routes, a western fossil dig and a dry riverbed lined with broken solar mirrors. Blowing sand cuts ground sight by 30% in the west. The center stays clear. [See the full map before you deploy](art/glasswind-basin-12-14.jpg).
+
+- **Tap blue geysers on either map.** Press **E** then **P** on a builder to place your army's extractor. Upgrade it from 5 to 9 to 15 Flux per second. All research now costs Flux. You still need ore for construction, station upgrades and troops.
+- **Plan your research.** Choose among 252 projects for each army. Click an outer goal and press **P**. Your station works through its prerequisites and pays as each step starts.
+- **Fly with Princess Aurelia.** Send her up from the Dawn divan with **E**. Alternate spear casts build into a fan of feathers. **Q** heals and cleanses nearby allies and primes the next fan.
+- **Breach a dome.** A single health bar tracks the barrier. Hostile fire crossing the shell hits the dome. Once inside, an enemy can hit defenders directly.
+- **Watch the brood grow.** A Brood Mortar passes its size bonus to its projectile, incubator and larvae. For the Hollow, Requiem's bell now unravels and retreats underground when its field fades.
 
 ## [Playtest 12.13 · Unbroken](https://github.com/nzahos/Drift-Command/releases/tag/v0.8.0-playtest12.13)
 
@@ -54,13 +64,14 @@ This is a development playtest using Steam's Spacewar App ID 480. Spacewar may a
 
 ## Research and field tactics
 
-Every army has a **64-project research tree**. Build a research station, select it and press **K**. Follow one of six branches to a signature project and a keystone. The field guide lets you explore every army's tree outside a match.
+Every army has a **252-project research tree**. Select a completed research station and press **K**. Four foundations lead to eight branches. Follow a branch to its strongest perks and a repeatable project at the rim. Press **F1** to browse every army's tree in the field guide.
 
 - **Pick a goal.** Select a distant perk to see its route. **Ctrl + click** or **Queue route** pays for all missing prerequisites and the perk. **Shift + click** adds individual projects. Use **U** to upgrade a station for higher tiers.
-- **Pay per step.** At a tier 1 station, select even a tier 3 goal and press **P**. The station completes the lower tiers first, spending ore only as each step starts. It waits for more ore or a manual **U** upgrade when necessary.
+- **Pay per step.** At a tier 1 station, select even a tier 3 goal and press **P**. The station completes the lower tiers first, spending Flux only as each step starts. It waits for more Flux or a manual **U** upgrade when necessary.
 - **Manage the clock.** Press **Q** for a schedule with finish times, move waiting projects and check refunds before cancelling. **Tab** switches stations. Each can work on a different branch at the same time. The battle continues while the tree is open.
 - **Practice in Unit browser.** Choose a research station under **Structures** and press **K**. Click **Lab clock** to try a route at **1×**, **8×** or **64×** with match prices. Combat keeps its usual speed. **Space** pauses the sandbox.
-- **Try Twin aftershocks.** At a tier 3 Veilborn Dark Archive, take the Starless pact branch. The eight-project route costs 4,535 ore and takes 8 minutes 40 seconds from scratch. A tier 4 Sun Eater's bomb then splits into two more blasts.
+- **Try Twin aftershocks.** At a tier 3 Veilborn Dark Archive, take the Starless branch. The eight-project route costs 4,535 Flux and takes 8 minutes 40 seconds from scratch. A tier 4 Sun Eater's bomb then splits into two more blasts.
+- **Invest spare Flux.** The eight projects marked ∞ have no rank limit. Giant stock gives troops 2% more size and health in exchange for 1% more travel time per rank. Escalation adds 0.1% weapon damage per rank. Each successive rank costs more.
 
 The Veilborn's buildings spread **50% farther**. Only the main base can start outside friendly shadow. Select a completed building and press **N** to move it to friendly shadow. Each building has its own five-minute recharge. Sun Eaters grant sight throughout their night. Tier 4 covers 216 m and can launch a shadow bomb every 30 seconds.
 
@@ -84,7 +95,7 @@ Select a Mirekin Tender to grow two new defenses on Blight. **O** places the Aby
 - **Find blue ore.** Guarded blue veins hold twice as much ore. A worker brings home 15% more per full trip. The Syndicate’s Skyjack shows each vein it drains.
 - **Tune a skirmish.** Try **Very Easy** or **Easy** between Training and Standard. In **Settings → Performance**, adjust **RTS detail range** to keep detailed models and animations visible farther out. The new default is 130%.
 
-Use **12.13** on every PC before starting a Steam lobby.
+Use **12.14** on every PC before starting a Steam lobby.
 
 ## First orders
 
@@ -97,7 +108,7 @@ Use **12.13** on every PC before starting a Steam lobby.
 
 ![Unit browser with a live practice fight](art/sandbox.png)
 
-Choose **Unit browser** from the title screen. Press **Ctrl + F** or **/** to search across factions. Select any of 326 units and structures, or Shift-click to add one to the existing fight. Armed dummies return fire. Try a tier 3 command base for super abilities.
+Choose **Unit browser** from the title screen. Press **Ctrl + F** or **/** to search across factions. Select any of 337 units and structures, or Shift-click to add one to the existing fight. Armed dummies return fire. Try a tier 3 command base for super abilities.
 
 | Control | Action |
 | --- | --- |
