@@ -1,6 +1,6 @@
 # Drift Command
 
-[![Glasswind gameplay preview](https://github.com/nzahos/Drift-Command/releases/download/v0.8.0-playtest12.14/Patch-Preview.png)](https://github.com/nzahos/Drift-Command/releases/tag/v0.8.0-playtest12.14)
+[![Sirocco gameplay preview](https://github.com/nzahos/Drift-Command/releases/download/v0.8.0-playtest12.15/Patch-Preview.png)](https://github.com/nzahos/Drift-Command/releases/tag/v0.8.0-playtest12.15)
 
 A Windows real-time strategy playtest with 11 factions. Build a base, command an army, or jump into first person and fight alongside your troops.
 
@@ -16,9 +16,15 @@ A Windows real-time strategy playtest with 11 factions. Build a base, command an
 
 Use the **left and right arrows** on Play to browse patch artwork, highlights and notes. **Latest** jumps back to the newest patch. Browsing leaves the installed version alone. **NEW** marks patches since the last version you played on this PC. Starting a game clears the badge for that patch and every earlier one.
 
-No Git, GitHub account, Unity editor or separate .NET installation is needed. The first install needs internet access. Keep about 1 GB free for installing and updating. A graphics device with Direct3D 11 support is required.
+No Git, GitHub account, Unity editor or separate .NET installation is needed. The first install needs internet access. Keep about 3 GB free for installing and updating. A graphics device with Direct3D 11 support is required.
 
 The launcher verifies the publisher signature on both update lists, checks the new launcher file and verifies the game archive and its contents. The Windows executables do not have an Authenticode certificate. Download the launcher from this repository. If you prefer a manual install, extract the full Windows ZIP before starting `Drift Command.exe`.
+
+## Watch a faction guide
+
+Choose a faction on the main menu and press **V**, or open **Watch guide** from **F1**. Each of the eleven guides uses footage from the game with narration and subtitles. They work offline. Online battles keep running while you watch.
+
+Press **1–3** for an opening, combat and the faction's special mechanic. Press **4** for Flux, **5** for a research route, **6** for its effect in battle or **7** for a major power. Use **Space** to pause, the **arrow keys** to skip five seconds, **C** for captions and **F** for full screen. Pick another portrait to switch guides.
 
 ## Play with friends
 
@@ -26,11 +32,21 @@ The launcher verifies the publisher signature on both update lists, checks the n
 
 This is a development playtest using Steam's Spacewar App ID 480. Spacewar may appear as the game name. Testing tools are available to all players through **F8**, so play with people you trust. Solo and local network play do not need Steam.
 
+## [Playtest 12.15 · Sirocco](https://github.com/nzahos/Drift-Command/releases/tag/v0.8.0-playtest12.15)
+
+**Watch the western sky on Glasswind Basin.** A sandstorm sweeps across the map every 4 min 30 s. The warning gives you 20 seconds to move. Ground troops lose 45% of their sight inside the front. Aircraft and troops on walls can still spot for artillery.
+
+- **Tame a Dune Scorpion.** Wildbound Beastcallers can spend 18 Spirit and one supply to bond with one. Use **Q** to interrupt and slow nearby enemies. A wild scorpion caught in Veilborn shadow for ten seconds becomes a crystal-spined guardian.
+- **Follow the shadow.** It climbs fossil ribs and ancient ruins, then recedes as the land clears. It stops at the map edge. Click a landmark for its name, description and portrait.
+- **Build over a Flux pit.** Select a worker, press **E** then **P** and click the blue plasma. Pits are twice as wide on both maps. Each army has its own machinery or tendrils to draw energy up from below.
+- **Race for Flux.** Check the blue rings on **F7**. There are half as many pits and every rim is at least 100 m from the starting bases. The first crew to begin work claims the pit. It never runs dry and pays 33% faster.
+- **Looking for research?** For Veilborn, select a Weaver and press **E** then **K** to build a **Dark Archive** on friendly shadow. Select the finished Archive and press **K**. **F1 → Research** shows the right worker and building for any of the eleven armies.
+
 ## [Playtest 12.14 · Glasswind](https://github.com/nzahos/Drift-Command/releases/tag/v0.8.0-playtest12.14)
 
-**Choose Glasswind Basin or Frontier in the battle lobby.** The new 1,024 × 1,024 m desert has two oasis routes, a western fossil dig and a dry riverbed lined with broken solar mirrors. Blowing sand cuts ground sight by 30% in the west. The center stays clear. [See the full map before you deploy](art/glasswind-basin-12-14.jpg).
+**Choose Glasswind Basin or Frontier in the battle lobby.** The new 1,024 × 1,024 m desert has two oasis routes, a western fossil dig and a dry riverbed lined with broken solar mirrors. Blowing sand cuts ground sight by 30% in the west. A heavier storm crosses the whole map in Sirocco. [See the full map before you deploy](art/glasswind-basin-12-14.jpg).
 
-- **Tap blue geysers on either map.** Press **E** then **P** on a builder to place your army's extractor. Upgrade it from 5 to 9 to 15 Flux per second. All research now costs Flux. You still need ore for construction, station upgrades and troops.
+- **Tap blue geysers on either map.** Press **E** then **P** on a builder to place your army's extractor. Upgrade it to earn 6.65, 11.97 or 19.95 Flux per second. All research now costs Flux. You still need ore for construction, station upgrades and troops.
 - **Plan your research.** Choose among 252 projects for each army. Click an outer goal and press **P**. Your station works through its prerequisites and pays as each step starts.
 - **Fly with Princess Aurelia.** Send her up from the Dawn divan with **E**. Alternate spear casts build into a fan of feathers. **Q** heals and cleanses nearby allies and primes the next fan.
 - **Breach a dome.** A single health bar tracks the barrier. Hostile fire crossing the shell hits the dome. Once inside, an enemy can hit defenders directly.
@@ -95,7 +111,7 @@ Select a Mirekin Tender to grow two new defenses on Blight. **O** places the Aby
 - **Find blue ore.** Guarded blue veins hold twice as much ore. A worker brings home 15% more per full trip. The Syndicate’s Skyjack shows each vein it drains.
 - **Tune a skirmish.** Try **Very Easy** or **Easy** between Training and Standard. In **Settings → Performance**, adjust **RTS detail range** to keep detailed models and animations visible farther out. The new default is 130%.
 
-Use **12.14** on every PC before starting a Steam lobby.
+Use **12.15** on every PC before starting a Steam lobby.
 
 ## First orders
 
@@ -108,7 +124,7 @@ Use **12.14** on every PC before starting a Steam lobby.
 
 ![Unit browser with a live practice fight](art/sandbox.png)
 
-Choose **Unit browser** from the title screen. Press **Ctrl + F** or **/** to search across factions. Select any of 337 units and structures, or Shift-click to add one to the existing fight. Armed dummies return fire. Try a tier 3 command base for super abilities.
+Choose **Unit browser** from the title screen. Press **Ctrl + F** or **/** to search across factions. Select any of 338 units and structures, or Shift-click to add one to the existing fight. Armed dummies return fire. Try a tier 3 command base for super abilities.
 
 | Control | Action |
 | --- | --- |
